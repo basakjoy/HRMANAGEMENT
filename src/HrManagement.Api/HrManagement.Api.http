@@ -1,0 +1,6 @@
+@HrManagement.Api_HostAddress = http://localhost:5217
+
+GET {{HrManagement.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

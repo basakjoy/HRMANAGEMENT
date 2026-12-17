@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: hrmanagement-postgres
+    environment:
+      POSTGRES_DB: hrmanagement
+      POSTGRES_USER: hruser
+      POSTGRES_PASSWORD: hrpassword
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hruser -d hrmanagement"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hrmanagement-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      Database__Provider: Postgres
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=hrmanagement;Username=hruser;Password=hrpassword"
+      Jwt__Secret: "PRODUCTION_JWT_SECRET_KEY_CHANGE_ME_AT_LEAST_32_CHARS!"
+      Seed__Enabled: "true"
+    ports:
+      - "8080:8080"
+
+volumes:
+  pgdata:

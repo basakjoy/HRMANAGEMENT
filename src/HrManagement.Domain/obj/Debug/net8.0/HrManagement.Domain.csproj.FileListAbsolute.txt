@@ -1,0 +1,11 @@
+E:\hrManagement\src\HrManagement.Domain\bin\Debug\net8.0\HrManagement.Domain.deps.json
+E:\hrManagement\src\HrManagement.Domain\bin\Debug\net8.0\HrManagement.Domain.dll
+E:\hrManagement\src\HrManagement.Domain\bin\Debug\net8.0\HrManagement.Domain.pdb
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\HrManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\HrManagement.Domain.AssemblyInfoInputs.cache
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\HrManagement.Domain.AssemblyInfo.cs
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\HrManagement.Domain.csproj.CoreCompileInputs.cache
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\HrManagement.Domain.dll
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\refint\HrManagement.Domain.dll
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\HrManagement.Domain.pdb
+E:\hrManagement\src\HrManagement.Domain\obj\Debug\net8.0\ref\HrManagement.Domain.dll

@@ -1,0 +1,6 @@
+{
+  "HrManagement.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\hrManagement\\src\\HrManagement.Api",
+  "HrManagement.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\hrManagement\\src\\HrManagement.Application",
+  "HrManagement.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\hrManagement\\src\\HrManagement.Domain",
+  "HrManagement.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "E:\\hrManagement\\src\\HrManagement.Infrastructure"
+}

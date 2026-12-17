@@ -1,0 +1,15 @@
+E:\hrManagement\src\HrManagement.Application\bin\Debug\net8.0\HrManagement.Application.deps.json
+E:\hrManagement\src\HrManagement.Application\bin\Debug\net8.0\HrManagement.Application.dll
+E:\hrManagement\src\HrManagement.Application\bin\Debug\net8.0\HrManagement.Application.pdb
+E:\hrManagement\src\HrManagement.Application\bin\Debug\net8.0\HrManagement.Domain.dll
+E:\hrManagement\src\HrManagement.Application\bin\Debug\net8.0\HrManagement.Domain.pdb
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.csproj.AssemblyReference.cache
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.AssemblyInfoInputs.cache
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.AssemblyInfo.cs
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.csproj.CoreCompileInputs.cache
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManage.32A7B713.Up2Date
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.dll
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\refint\HrManagement.Application.dll
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\HrManagement.Application.pdb
+E:\hrManagement\src\HrManagement.Application\obj\Debug\net8.0\ref\HrManagement.Application.dll
